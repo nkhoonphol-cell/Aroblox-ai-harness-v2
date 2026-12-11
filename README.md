@@ -1,5 +1,7 @@
 # Roblox AI Harness v2 (Rojo-First, Multi-Dev, Token-Optimized)
 
+> **⚠️ ALPHA / WORK IN PROGRESS:** This project is not 100% finished yet and is still under active development. Expect ongoing tuning, bugs, and changes across camera, movement, procedural R6 animations, and HUD systems.
+
 A thin natural-language front-end backed by a deterministic zero-token Python engine (`harness/`).
 Every teammate can build code, design 3D maps, and use AI/MCP with clear boundaries.
 
